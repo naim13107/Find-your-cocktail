@@ -1,0 +1,134 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+main {
+    flex: 1; 
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    background-color: bisque;
+}
+.title2{
+    font-size: 50px;
+    color: orange;
+}
+.glass-fa{
+    font-size: 50px;
+    color: orangered;
+}
+.search-bar{
+      width: 50%;
+    height: 40px;
+    border-radius: 15px;
+    border: 0.05px solid gray;
+    box-shadow: 0px 5px 15px gray;
+}
+  
+.search-btn{
+
+    background-color: orange;
+    border: none;
+}
+.search-btn:hover{
+    background-color: orangered;
+    transform: scale(1.05);
+}
+.main-container{
+    margin-top: 100px;
+}
+.card-img{
+ margin: auto;
+ margin-bottom: 20px;
+ width: 400px;
+ height: 400px;
+ border-radius:15px ;
+ 
+}
+.card{
+    justify-content: center;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    width: 400px;
+    background-color: antiquewhite;
+    box-shadow: 0px 5px 15px gray;
+}
+.card:hover{
+    transform: translateY(-3px);
+}
+.btn-card{
+    padding: 5px;
+    margin-bottom: 5px;
+    width:100%;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 15px;
+
+}
+.btn-card:hover{
+    background-color: orangered;
+    transform: scale(1.03);
+}
+.btn-card2{
+   padding: 5px;
+    width: 100%;
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 15px;
+
+}
+.btn-card2:hover{
+    background-color: orangered;
+    transform: scale(1.03);
+}
+
+.cart-img{
+    text-align: center;
+    width:50px;
+    height:30px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+      
+}
+.cart-content{
+    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+
+}
+.cart-container{
+    background-color: antiquewhite;
+    box-shadow: 0px 5px 15px gray;
+}
+.foot{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 180px;
+    background-color: rgb(138, 80, 10);
+    margin: auto;
+}
+.foot h4{
+    color: azure;
+    margin: auto;
+
+}
+.modal-body{
+    background-color: bisque;
+}
+.modal-header{
+    color: white;
+    background-color: orange;
+}
+.modal-footer{
+    color: white;
+    background-color: orange;
+}

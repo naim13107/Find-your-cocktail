@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Your Drink</title>
+'
+'   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="cocktail.css">
+</head>
+<body>
+   
+
+    <header>
+            <div class="d-flex flex-row justify-content-center gap-3">
+                <h1 class="text-center title2 ">Search Your Drink</h1>
+                <i class="fa-solid fa-martini-glass-citrus glass-fa"></i>
+            </div>
+
+            <div class="search-box d-flex gap-3 justify-content-center mt-5 ">
+            <input type="text" id="search-bar" class="search-bar w-50 " placeholder="Type your desired drink">
+            <button id="search-btn" class="btn btn-primary search-btn"> Search </button>
+            </div>
+    </header>
+    <main>
+
+
+        <div class="main-container d-flex flex-wrap gap-2 mb-5">
+            <div  class="col-9 product-container">
+                   <div id="product-container" class="d-flex flex-wrap justify-content-center gap-3">
+                     
+                     
+                   </div>   
+                  
+            </div>
+            <div id="cart-container" class="col-2 cart-container rounded-5 h-100">
+                        <div><h3 class="text-center d-flex gap-2 m-5">Total item:  <span id="totalcount">0</span> </h3></div>
+                        <hr>
+                        <div class="row d-flex flex-wrap ">
+                            <div class="col-2 mx-1"> <h5 class="text-center">SL</h5></div>
+                            <div class="col-4 mx-1"> <h5 class="text-center">Img</h5></div>
+                            <div class="col-5 mx-1"> <h5 class="text-center">Name</h5></div>
+                        </div>
+                        <hr>
+                        <div id="in-cart-container" class="row d-flex flex-wrap justify-content-center">
+                            
+                        </div>
+                         
+                    
+            </div>
+
+            <div class="modal" id="drinkModal" tabindex="-1">
+            <div class="modal-dialog">
+             <div class="modal-content">
+            <div class="modal-header">
+            <h5 class="modal-title">Drink Details</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div id="modal-body" class="modal-body">
+           
+        </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-danger " data-bs-dismiss="modal">Close</button>
+        
+        </div>
+         </div>
+        </div>
+        </div>
+        </div>
+      
+        
+
+    </main>
+    <footer>
+        <div class="foot ">
+            <h4 class="text-center">Powered By Naim</h4>
+        </div>
+    </footer>
+
+    <script src="cocktail.js"></script>
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
